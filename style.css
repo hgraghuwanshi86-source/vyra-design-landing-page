@@ -1,0 +1,166 @@
+*{
+    margin:0%;
+    padding:0%;
+}
+html,body{
+    height:100%;
+    width:100%;
+}
+#main{
+    height:100%;
+    width:100%;
+    display:flex;
+    flex-direction: column;
+}
+#main #nav
+{
+    height:10%;
+    width: 100%;
+    display:flex;
+}
+#nav #left{
+    height:100%;
+    width:30%;
+     display:flex;
+    justify-content: center;
+    align-items: center;
+  font-family: "Black Ops One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: x-large;
+}
+#nav #middle{
+    height:100%;
+    width:40%;
+    display:flex;
+    justify-content: space-around;
+    align-items: center;
+}
+#nav #right{
+    height:100%;
+    width:30%;
+     display:flex;
+    justify-content: center;
+    align-items: center;
+}
+button{
+    height:60% ;
+    width:50%;
+    background-color: black;
+    border-radius: 5px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    border-color: antiquewhite;
+    color:white 
+}
+#main #bot
+{
+    height:50%;
+    width:100%;
+    gap: 20px;
+    display:flex;
+    justify-content: center;
+    flex-direction: column;   
+}
+#bot #for
+{
+    height:10%;
+    width:fit-content;
+    display: flex;
+    justify-content: center;
+    border-color: black;
+    border: 2px ;
+    border-style: solid;
+    align-self: center;
+    border-radius: 20px;
+    padding: 8px 15px;
+}
+#bot #e{
+    height:auto;
+    display: flex;
+    justify-content: center;
+    align-self: center;
+    font-size: 55px;
+    width: 65%;
+    align-self: center;
+   text-align: center; 
+}
+#bot #p
+{height:auto;
+    width: 60%;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    align-self: center;
+}
+#bot #two
+{
+    height:auto;
+    width:100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;  
+}
+#bot #box{
+    height: 50px;
+    width: 180px;
+    border-radius: 5px;
+    border: 1px solid black;
+   color:white;
+   background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+#bot #plan{ 
+    border-radius:5px ;
+    height: 50px;
+    width: 180px;
+    border: 1px solid black; 
+    display: flex;
+    text-align:center ;
+    justify-content: center;
+    align-items: center;
+}
+#main #tom
+{
+    height:40%;
+    width:100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+#tom .preview {
+    height: 80%;
+    width: 25%;
+    border-radius: 15px;
+    border:1px solid black;
+    border-shadow : 0px 8px 20px rgba(0, 0, 0, 0.35);
+}
+.preview img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    border-radius :15px;
+}
+#tom .preview + .preview {
+    margin-left:-80px;
+}
+.preview:nth-child(1)
+{
+    transform:rotate(-8deg);
+
+}
+.preview:nth-child(2)
+{
+    transform:rotate(0deg);
+
+}
+.preview:nth-child(3)
+{
+    transform:rotate(8deg);
+
+}
